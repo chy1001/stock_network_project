@@ -6,7 +6,7 @@ The complete analysis is in [`SI608_Stock_Network_Final.ipynb`](SI608_Stock_Netw
 
 ## Research questions
 
-1. **Network structure and market volativity:** How closely do stock-correlation communities match GICS sectors, and how does this relationship vary with market volatility?
+1. **Network structure and market volatility:** How closely do stock-correlation communities match GICS sectors, and how does this relationship vary with market volatility?
 2. **Portfolio construction:** Can network information help build a portfolio with competitive risk-adjusted performance compared with simpler stock-selection rules and equity ETFs?
 
 ## Data
@@ -18,9 +18,7 @@ The complete analysis is in [`SI608_Stock_Network_Final.ipynb`](SI608_Stock_Netw
 | Sector labels | [`sp500.html`](sp500.html), a snapshot of the [public S&P 500 company list](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies). Tickers are matched to GICS sector labels. |
 | ETF prices | Local Yahoo Finance adjusted-close snapshots in [`external_data/`](external_data/): SPY, VOO, IVV, VTI, QQQ, and BIL. Equity ETFs are benchmarks; BIL is used as a Treasury-bill proxy. |
 
-The original price dataset contains **465 stocks and 2,500 trading days**, from April 8, 2013 to March 10, 2023. We match **404 stocks** to sector labels across **11 sectors** and list the 61 unmatched tickers in the notebook. All 2,500 price dates have a matching VIX observation in the included snapshot.
-
-The sector labels are a current snapshot rather than point-in-time classifications. The original retrieval times of the VIX and sector snapshots were not recorded; the notebook records file hashes for traceability.
+The original price dataset contains **465 stocks and 2,500 trading days**, from April 8, 2013 to March 10, 2023. We match **404 stocks** to sector labels across **11 sectors** and list the 61 unmatched tickers in the notebook. All 2,500 price dates have a matching VIX observation in the included snapshot. 
 
 ## Methods
 
@@ -37,15 +35,11 @@ The sector labels are a current snapshot rather than point-in-time classificatio
 
 The main candidate uses the **k=50 network**. At each rebalance, it cycles through Louvain communities and selects stocks with low weighted degree. The portfolio begins with **30 equal-weighted stocks**, with no more than **four per GICS sector**.
 
-We compare it with a k=50 degree-only portfolio, other network variants, a GICS-balanced low-volatility portfolio, same-universe allocation methods (equal weight, inverse volatility, HRP, minimum variance, and an MST-periphery rule), and equity ETFs. The global top-10% **portfolio** network uses positive correlations, unlike the absolute-correlation global structural network.
-
-Signals use the previous 60 trading days. Execution is assumed at the next close, followed by a 20-trading-day holding period. Stock-portfolio returns include a modeled **25-basis-point cost on one-way turnover**; ETFs are bought once with a modeled entry cost. We report return, volatility, Sharpe ratio relative to BIL, maximum drawdown, and paired block bootstrap intervals for mean 20-day net return differences.
+**We compare it with a k=50 degree-only portfolio, other network variants, a GICS-balanced low-volatility portfolio, same-universe allocation methods (equal weight, inverse volatility, HRP, minimum variance, and an MST-periphery rule), and equity ETFs.** We use the previous 60 trading days of data to select stocks, trade at the next close, and hold the portfolio for 20 trading days. Stock portfolios include a modeled 25-basis-point cost on one-way turnover; ETFs incur a one-time entry cost. We compare returns, volatility, Sharpe ratio relative to BIL, and maximum drawdown. We also use a paired block bootstrap to assess differences in 20-day net returns.
 
 The notebook also tests different values of k, a walk-forward rule that selects k using past performance, volatility forecasting, and defensive overlays using BIL.
 
 ## Selected results
-
-Results below refer to the included historical snapshots and are exploratory:
 
 - The raw k=50 and global top-10% networks both show more same-sector edges than the shuffled-label expectation, but their communities do not perfectly match GICS sectors.
 - In the full portfolio backtest, the k=50 community portfolio earned **19.76% annualized net return**, compared with **18.29%** for k=50 degree-only and **12.16%** for SPY. The bootstrap interval for the 20-day return difference versus degree-only includes zero.
