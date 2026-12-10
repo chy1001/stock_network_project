@@ -6,7 +6,7 @@ The complete analysis is in [`SI608_Stock_Network_Final.ipynb`](SI608_Stock_Netw
 
 ## Research questions
 
-1. **Network structure and market stress:** How closely do stock-correlation communities match GICS sectors, and how does this relationship vary with market volatility?
+1. **Network structure and market volativity:** How closely do stock-correlation communities match GICS sectors, and how does this relationship vary with market volatility?
 2. **Portfolio construction:** Can network information help build a portfolio with competitive risk-adjusted performance compared with simpler stock-selection rules and equity ETFs?
 
 ## Data
