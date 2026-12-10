@@ -1,0 +1,18 @@
+group,strategy,annualized net return,volatility,return / volatility,Sharpe ratio (vs BIL),max drawdown,turnover / rebalance
+Candidate,k=50 community (candidate),19.76%,15.94%,1.24,1.17,-29.77%,0.49
+Network variants,k=50 degree-only,18.29%,16.23%,1.13,1.08,-32.40%,0.42
+Network variants,k=10 community,18.76%,16.20%,1.16,1.10,-30.92%,0.54
+Network variants,k=10 degree-only,17.08%,15.83%,1.08,1.03,-30.29%,0.44
+Network variants,Global top-10% community,14.15%,16.67%,0.85,0.84,-36.46%,0.55
+Network variants,Global top-10% degree-only,16.24%,15.95%,1.02,0.98,-29.93%,0.44
+Same-universe benchmarks,MST periphery,13.28%,18.25%,0.73,0.74,-37.66%,0.81
+Same-universe benchmarks,"Equal weight (1/N), all 404",16.39%,18.17%,0.90,0.89,-38.07%,0.03
+Same-universe benchmarks,Inverse volatility,15.14%,17.13%,0.88,0.87,-37.11%,0.06
+Same-universe benchmarks,HRP,13.41%,15.65%,0.86,0.84,-34.27%,0.22
+Same-universe benchmarks,Minimum variance,11.39%,13.65%,0.83,0.81,-28.12%,0.49
+Same-universe benchmarks,GICS low volatility,10.99%,15.07%,0.73,0.72,-35.78%,0.40
+ETFs (different universe),SPY,12.16%,17.60%,0.69,0.70,-33.72%,—
+ETFs (different universe),VOO,12.18%,17.79%,0.68,0.70,-33.99%,—
+ETFs (different universe),IVV,12.16%,17.82%,0.68,0.70,-33.90%,—
+ETFs (different universe),VTI,11.79%,17.97%,0.66,0.67,-35.00%,—
+ETFs (different universe),QQQ,17.07%,21.48%,0.79,0.81,-35.12%,—

@@ -1,0 +1,5 @@
+outcome,Raw: beta_per_10_vix,Raw: p_value,Residual: beta_per_10_vix,Residual: p_value
+ARI: GICS sector vs Louvain,-0.0283,0.0064,-0.0010,0.9133
+Excess industry homophily,-0.0223,0.0001,-0.0052,0.5732
+Louvain modularity,-0.0196,0.1381,-0.0012,0.9180
+NMI: GICS sector vs Louvain,-0.0075,0.6549,+0.0037,0.8022

@@ -1,0 +1,12 @@
+strategy,correlation with SPY,beta to SPY,variance explained by SPY
+k=50 community (candidate),0.901,0.82,81.21%
+k=50 degree-only,0.887,0.82,78.74%
+k=10 community,0.907,0.83,82.18%
+Global top-10% community,0.898,0.85,80.69%
+MST periphery,0.869,0.90,75.59%
+"Equal weight (1/N), all 404",0.968,1.00,93.72%
+Inverse volatility,0.967,0.94,93.60%
+HRP,0.953,0.85,90.75%
+Minimum variance,0.824,0.64,67.84%
+GICS low volatility,0.905,0.77,81.87%
+QQQ,0.929,1.13,86.25%

@@ -1,0 +1,9 @@
+network: outcome,HAC lags=2,HAC lags=4,HAC lags=6,HAC lags=8,HAC lags=12,"non-overlapping, HC1"
+raw: ARI: GICS sector vs Louvain,0.0064,0.0081,0.0071,0.0073,0.0105,0.0090
+raw: Excess industry homophily,0.0001,0.0008,0.0017,0.0024,0.0044,0.0021
+raw: Louvain modularity,0.1381,0.1650,0.1937,0.2210,0.2727,0.2500
+raw: NMI: GICS sector vs Louvain,0.6549,0.6587,0.6568,0.6619,0.6784,0.5152
+residual: ARI: GICS sector vs Louvain,0.9133,0.9147,0.9064,0.8934,0.8842,0.5048
+residual: Excess industry homophily,0.5732,0.5822,0.5693,0.5643,0.5735,0.5407
+residual: Louvain modularity,0.9180,0.9274,0.9320,0.9356,0.9390,0.8968
+residual: NMI: GICS sector vs Louvain,0.8022,0.8064,0.7917,0.7644,0.7309,0.6271

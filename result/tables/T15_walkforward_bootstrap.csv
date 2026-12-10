@@ -1,0 +1,9 @@
+candidate,minus,mean 20-day difference,95% CI (3-period blocks),95% CI (6-period blocks),interval excludes zero
+Walk-forward k (all history),Equal weight (1/N),+0.10%,"[-0.23%, +0.48%]","[-0.26%, +0.51%]",no
+Walk-forward k (all history),k=50 degree-only,-0.02%,"[-0.24%, +0.18%]","[-0.20%, +0.15%]",no
+Walk-forward k (all history),HRP,+0.34%,"[-0.03%, +0.73%]","[-0.04%, +0.76%]",no
+Walk-forward k (all history),SPY,+0.41%,"[+0.05%, +0.78%]","[+0.03%, +0.81%]",yes
+Fixed k=50 community,Equal weight (1/N),+0.20%,"[-0.14%, +0.56%]","[-0.14%, +0.62%]",no
+Fixed k=50 community,k=50 degree-only,+0.07%,"[-0.15%, +0.27%]","[-0.12%, +0.24%]",no
+Fixed k=50 community,HRP,+0.44%,"[+0.07%, +0.84%]","[+0.06%, +0.87%]",yes
+Fixed k=50 community,SPY,+0.50%,"[+0.16%, +0.86%]","[+0.15%, +0.89%]",yes

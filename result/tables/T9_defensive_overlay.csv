@@ -1,0 +1,5 @@
+strategy,annualized net return,volatility,return / volatility,Sharpe ratio (vs BIL),max drawdown,defensive periods
+100% equity,19.76%,15.94%,1.24,1.17,-29.77%,0
+Static 80/20 with BIL,15.91%,12.69%,1.25,1.17,-24.14%,121
+VIX overlay,18.40%,14.26%,1.29,1.21,-25.59%,34
+Network-modularity overlay,18.93%,15.29%,1.24,1.17,-28.45%,26

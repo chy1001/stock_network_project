@@ -1,0 +1,10 @@
+item,value
+Price dates,"2,500 (2013-04-08 to 2023-03-10)"
+Tickers in dataset,465
+Matched to GICS sector (analysis universe),404
+"Unmatched, excluded",61
+GICS sectors,11
+"Rolling networks (60-day window, 20-day step)",123
+Portfolio rebalances (20-day holding),121
+Common backtest dates,"2,420 (2013-07-03 to 2023-02-10)"
+Risk-free proxy for Sharpe ratios,"BIL (SPDR 1-3 Month T-Bill ETF), annualized 0.67%"
